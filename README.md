@@ -36,7 +36,7 @@ Votre application web doit respecter les spécifications suivantes :
 - **Gestion des erreurs :** Votre application doit gérer les erreurs de manière élégante et informative pour l'utilisateur. Les messages d'erreur doivent être clairs et précis, sans révéler d'informations sensibles. Les erreurs doivent obligatoirement être gérées (par exemple, en laissant des pages blanches ou des messages d'erreur uniquement dans la console est inacceptable).
 - **Git :** Vous devez utiliser Git pour gérer votre code source. Chaque membre du groupe doit contribuer au projet et les commits doivent être clairs et bien documentés. Vous devez utiliser des branches pour travailler sur des fonctionnalités spécifiques et fusionner vos modifications de manière cohérente. S'il y a un doute sur la quantité de travail fourni par chaque membre du groupe, les commits et les branches seront examinés pour évaluer la contribution de chacun. Veillez donc à bien committer avec vos propres identifiants. **Ne supprimez aucune branche ou commit avant la fin du projet afin que le professeur puisse vérifier votre travail.**
 - **package.json :** Vous devez fournir un fichier `package.json` avec les dépendances nécessaires pour exécuter votre application. Vous devez également fournir un script `start` pour lancer votre application et un script `init` pour initialiser la base de données avec des données fictives des utilisateurs.
-- **README.md :** Vous devez fournir un fichier `README.md` avec des instructions claires pour installer et exécuter votre application. Vous y mettrez également le lien vers la vidéo de démonstration de votre application (voir les modalités de remises). 
+- **README.md :** Vous devez fournir un fichier `README.md` avec des instructions claires pour installer et exécuter votre application. Vous y mettrez également les liens vers vos deux vidéos (voir les [modalités du Q1](#4-modalités-du-q1)).
 
 ## 3. Évaluations
 
@@ -99,9 +99,12 @@ Mais si vous implémentez toutes les fonctionnalités mais que la qualité du co
 - Tous les membres du groupe doivent participer activement au code du projet (les contributions sur github doivent être visibles et seront analysées).
 - **Calendrier :**
   - Point de contrôle (connexion JWT et rôles) : **semaine du 23 novembre 2026**
-  - Version finale : **21 décembre 2026**
+  - Version finale (code et vidéos) : **4 janvier 2027 à 23h59** (date reportée, initialement fixée au 21 décembre 2026)
 - Le projet doit être remis sur votre git assigné, sur la branche principale du git (pas une autre branche). Le professeur prendra la dernière version disponible sur cette branche à la date de remise.
-- Pour la remise finale, vous réaliserez une vidéo (une par groupe) qui explique explicitement ce qui a été fait dans le projet et ce qui n'a pas été fait. Cette vidéo doit montrer une démonstration complète de votre application. Vous devez également expliquer les grandes lignes de votre code et les choix de conception que vous avez faits. La vidéo doit être déposée sur un service de partage de vidéos (YouTube, OneDrive, etc.). Le lien vers la vidéo doit être inclus dans le README.md de votre projet (faites attention à ce que le lien soit accessible sans connexion ou avec une connexion HELHa).
+- Pour la remise finale, chaque groupe réalisera **deux vidéos** :
+  - **Vidéo 1 — Les fonctionnalités :** une démonstration complète de votre application, qui décrit **toutes** les fonctionnalités réalisées. Elle est destinée au client : parlez de l'utilisation du site, pas du code. Elle sera aussi visible par tous les étudiants de Web2.
+  - **Vidéo 2 — L'architecture :** les points clés de votre architecture et vos choix de conception, les différences avec l'architecture vue au cours, ce qui n'est pas fini ou pourrait être amélioré, etc.
+- Les deux vidéos doivent être déposées sur un service de partage de vidéos (YouTube, OneDrive, etc.) et leurs liens doivent être inclus dans le README.md de votre projet. Vérifiez les accès : la vidéo 1 doit être accessible **sans connexion** (le client n'a pas de compte HELHa) ; la vidéo 2 peut l'être sans connexion ou avec une connexion HELHa.
 - **Examen de Q1 :** oral **par groupe**. Chaque membre du groupe doit être capable d'expliquer l'ensemble du code du projet, la documentation, etc. Chaque membre devra aussi répondre à des questions sur les technologies utilisées, les choix que vous avez faits, les difficultés rencontrées, etc. Vous devez également être capable de montrer votre application en fonctionnement.
 - Pour rappel, si vous n’obtenez pas au moins 8/20 à l'examen, la note est dite absorbante et devient la note de l'UE, indépendamment de la note obtenue pour le projet en tant que tel.
 
